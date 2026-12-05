@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "codex": {
+      "command": "codex-mcp-server"
+    }
+  }
+}
