@@ -1,0 +1,7 @@
+AGENT_CHAT.md
+.DS_Store
+Thumbs.db
+.env
+*.log
+__pycache__/
+*.pyc
